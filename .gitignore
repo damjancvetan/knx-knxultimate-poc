@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables - exclude all .env files except .env.example
+.env
+.env.*
+!.env.example
+
+# KNX Secure keyring files - contain sensitive credentials
+*.knxkeys
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
